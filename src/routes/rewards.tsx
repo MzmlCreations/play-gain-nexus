@@ -13,7 +13,7 @@ export const Route = createFileRoute("/rewards")({
         content:
           "See how Coins Hub coins convert into PayPal cash and popular gift cards. Learn the tier-based coin system and the monthly withdrawal schedule.",
       },
-      { property: "og:title", content: "Rewards — Coins Hub" },
+      { property: "og:title", content: "Rewards, Coins Hub" },
       { property: "og:url", content: "/rewards" },
       {
         property: "og:description",
@@ -145,7 +145,7 @@ function RewardsPage() {
           </InfoBlock>
           <InfoBlock icon={UserCheck} title="Recurring withdrawals">
             After your first withdrawal, all future withdrawals follow the regular monthly
-            schedule — coins earned in a month are available on the 15th of the next month.
+            schedule, coins earned in a month are available on the 15th of the next month.
           </InfoBlock>
         </div>
       </Section>

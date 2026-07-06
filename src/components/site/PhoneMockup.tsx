@@ -26,7 +26,7 @@ export function PhoneMockup() {
       <FloatingIcon icon={Zap} className="top-1/2 -left-16 text-[#6C63FF]" delay={2.4} />
       <FloatingIcon icon={Star} className="top-2 right-2 text-[#38B2AC]" delay={3} />
 
-      {/* Phone body — neumorphic extrusion */}
+      {/* Phone body, neumorphic extrusion */}
       <motion.div
         animate={{ y: [0, -12, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
@@ -40,7 +40,7 @@ export function PhoneMockup() {
         {/* Notch */}
         <div className="absolute left-1/2 top-3 z-20 h-6 w-24 -translate-x-1/2 rounded-b-2xl bg-[#3D4852]/85" />
 
-        {/* Screen — inset well */}
+        {/* Screen, inset well */}
         <div
           className="relative h-full w-full overflow-hidden rounded-[2.4rem]"
           style={{
@@ -55,7 +55,7 @@ export function PhoneMockup() {
             <span className="flex gap-1"><span>●●●●</span></span>
           </div>
 
-          {/* Balance card — extruded violet accent */}
+          {/* Balance card, extruded violet accent */}
           <div
             className="mx-4 mt-6 rounded-2xl p-4"
             style={{
@@ -76,7 +76,7 @@ export function PhoneMockup() {
             </div>
           </div>
 
-          {/* Quick actions — small neumorphic tiles */}
+          {/* Quick actions, small neumorphic tiles */}
           <div className="mx-4 mt-5 grid grid-cols-4 gap-2">
             {[
               { icon: Gamepad2, label: "Games", c: "#6C63FF" },

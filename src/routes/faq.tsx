@@ -13,7 +13,7 @@ import { FAQS } from "./index";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "FAQ — Coins Hub Help Center" },
+      { title: "FAQ, Coins Hub Help Center" },
       {
         name: "description",
         content:
@@ -32,7 +32,7 @@ export const Route = createFileRoute("/faq")({
 });
 
 const EXTRA = [
-  { q: "Is Coins Hub free?", a: "Yes — 100% free. No deposits, no subscription, no in-app purchases required to earn." },
+  { q: "Is Coins Hub free?", a: "Yes, 100% free. No deposits, no subscription, no in-app purchases required to earn." },
   { q: "How old do I need to be?", a: "You must be 18 or older to create a Coins Hub account." },
   { q: "Can I use a VPN?", a: "No. Using a VPN to change your country tier is against our fair play rules and can result in a permanent ban." },
   { q: "Can I have multiple accounts?", a: "One account per person and per device. Multiple accounts will be suspended." },

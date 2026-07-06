@@ -73,7 +73,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Coins Hub – Play Games & Earn Rewards | No Investment Required" },
+      { title: "Coins Hub | Play Games & Earn Rewards | No Investment Required" },
       {
         name: "description",
         content:
@@ -88,22 +88,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#E0E5EC" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Coins Hub" },
-      { property: "og:title", content: "Coins Hub – Play Games & Earn Rewards | No Investment Required" },
+      { property: "og:title", content: "Coins Hub | Play Games & Earn Rewards | No Investment Required" },
       {
         property: "og:description",
         content:
           "Earn coins by playing games, watching rewarded ads, completing surveys and simple offers. No deposits. No investment.",
       },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Coins Hub – Play Games & Earn Rewards | No Investment Required" },
+      { name: "twitter:title", content: "Coins Hub | Play Games & Earn Rewards | No Investment Required" },
       {
         name: "twitter:description",
         content:
-          "Play games, watch rewarded ads, complete surveys and redeem real rewards. 100% free — no investment.",
+          "Play games, watch rewarded ads, complete surveys and redeem real rewards. 100% free, no investment.",
       },
-      { name: "description", content: "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment — just fun and real rewards." },
-      { property: "og:description", content: "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment — just fun and real rewards." },
-      { name: "twitter:description", content: "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment — just fun and real rewards." },
+      { name: "description", content: "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment, just fun and real rewards." },
+      { property: "og:description", content: "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment, just fun and real rewards." },
+      { name: "twitter:description", content: "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment, just fun and real rewards." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/3e609be4-71fd-46cb-9182-122c4b4173fa" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/3e609be4-71fd-46cb-9182-122c4b4173fa" },
     ],

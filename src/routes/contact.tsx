@@ -63,7 +63,7 @@ function ContactPage() {
             Cheyenne, WY 82001
           </InfoCard>
           <InfoCard icon={Clock} title="Business Hours">
-            Mon – Fri · 9:00 – 18:00 (UTC)
+            Mon | Fri · 9:00 | 18:00 (UTC)
             <br />
             Weekend: limited support
           </InfoCard>
@@ -101,7 +101,7 @@ function ContactPage() {
             className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary to-secondary px-6 py-3.5 text-sm font-semibold text-white shadow-glow transition hover:scale-[1.01]"
           >
             <Send className="h-4 w-4" />
-            {submitted ? "Message sent — thank you!" : "Send message"}
+            {submitted ? "Message sent, thank you!" : "Send message"}
           </button>
         </motion.form>
       </div>
@@ -124,7 +124,7 @@ function ContactPage() {
             },
             {
               q: "I didn't receive my coins for an offer",
-              a: "Include the offer name and screenshot — we'll investigate with the partner.",
+              a: "Include the offer name and screenshot, we'll investigate with the partner.",
             },
             {
               q: "How do I delete my account?",
@@ -132,7 +132,7 @@ function ContactPage() {
             },
             {
               q: "Do you offer partnerships?",
-              a: "Absolutely — reach us with a short pitch and we'll route it to the right team.",
+              a: "Absolutely, reach us with a short pitch and we'll route it to the right team.",
             },
           ].map((f) => (
             <div key={f.q} className="glass gradient-border rounded-2xl p-5">

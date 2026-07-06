@@ -48,18 +48,18 @@ import { useState } from "react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Coins Hub – Play Games & Earn Rewards | No Investment Required" },
+      { title: "Coins Hub | Play Games & Earn Rewards | No Investment Required" },
       {
         name: "description",
         content:
-          "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment — just fun and real rewards.",
+          "Coins Hub rewards users for playing games, completing surveys, watching rewarded ads, and finishing offers. No deposits, no investment, just fun and real rewards.",
       },
-      { property: "og:title", content: "Coins Hub – Play Games & Earn Rewards" },
+      { property: "og:title", content: "Coins Hub | Play Games & Earn Rewards" },
       { property: "og:url", content: "/" },
       {
         property: "og:description",
         content:
-          "Play games, watch rewarded ads, complete surveys and offers. 100% free — no deposits, no investment.",
+          "Play games, watch rewarded ads, complete surveys and offers. 100% free, no deposits, no investment.",
       },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -104,7 +104,7 @@ function Hero() {
             className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold text-muted-foreground"
           >
             <Sparkles className="h-3.5 w-3.5 text-accent" />
-            100% Free — No Deposits, No Investment
+            100% Free, No Deposits, No Investment
           </motion.span>
 
           <motion.h1
@@ -120,7 +120,7 @@ function Hero() {
 
           <motion.p variants={fadeUp} className="mx-auto mt-6 max-w-xl text-base text-muted-foreground lg:mx-0">
             Coins Hub rewards users for playing games, completing surveys, watching
-            rewarded ads, and finishing offers. No deposits, no investment — just fun
+            rewarded ads, and finishing offers. No deposits, no investment, just fun
             activities and real rewards.
           </motion.p>
 
@@ -210,7 +210,7 @@ function Trust() {
 /* ----------------------------- HOW IT WORKS ------------------------------ */
 export const HOW_STEPS = [
   { icon: Download, title: "Download App", desc: "Grab Coins Hub free from Google Play." },
-  { icon: Users, title: "Create Account", desc: "Sign up in seconds — no card required." },
+  { icon: Users, title: "Create Account", desc: "Sign up in seconds, no card required." },
   { icon: Gamepad2, title: "Choose a Game", desc: "Pick from Coin Runner, Coin Stack or Coin Match." },
   { icon: Video, title: "Play & Watch Rewarded Ads", desc: "Earn coins as you play." },
   { icon: ClipboardList, title: "Complete Offers & Surveys", desc: "Boost your balance with quick tasks." },
@@ -223,7 +223,7 @@ function HowItWorks() {
       <SectionHeader
         eyebrow="How it works"
         title={<>How Coins Hub <span className="text-gradient">works</span></>}
-        subtitle="From download to your first redemption — six simple steps, zero investment required."
+        subtitle="From download to your first redemption, six simple steps, zero investment required."
       />
 
       <div className="relative mt-16">
@@ -296,7 +296,7 @@ function ThreeGames() {
       <SectionHeader
         eyebrow="Games"
         title={<>Three premium games. <span className="text-gradient">One wallet.</span></>}
-        subtitle="Each game has its own vibe — all your coins live in a single shared wallet."
+        subtitle="Each game has its own vibe, all your coins live in a single shared wallet."
       />
       <motion.div
         variants={stagger}
@@ -630,7 +630,7 @@ function Withdrawal() {
       <SectionHeader
         eyebrow="Withdrawals"
         title={<>Simple, <span className="text-gradient">predictable payouts</span></>}
-        subtitle="A clear, honest process — from earning your first coin to receiving your reward."
+        subtitle="A clear, honest process, from earning your first coin to receiving your reward."
       />
 
       <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
@@ -669,7 +669,7 @@ function Withdrawal() {
             <p className="font-display text-lg font-bold">Important notice</p>
             <p className="mt-2 text-sm text-muted-foreground">
               Your <strong className="text-foreground">first withdrawal</strong> requires a longer
-              processing period as described in the app policy — coins earned in a given month
+              processing period as described in the app policy, coins earned in a given month
               become available two months later. After your first withdrawal, all future
               payouts follow the regular monthly schedule (processed on the 15th of the
               following month).
@@ -768,9 +768,9 @@ export const FAQS = [
   { q: "Do I need investment?", a: "No. Coins Hub is not an investment, gambling, or trading platform. All earning methods are 100% free." },
   { q: "How are rewards calculated?", a: "Coins earned depend on your country tier and the ad or offer. Coins convert to real rewards at a rate of 1,000 coins = $1." },
   { q: "How long do withdrawals take?", a: "Your first withdrawal takes about two months as described in the app policy. After that, all withdrawals follow the regular monthly schedule (payouts on the 15th)." },
-  { q: "Can I play multiple games?", a: "Yes — all three games (Coin Runner, Coin Stack, Coin Match) share the same wallet." },
+  { q: "Can I play multiple games?", a: "Yes, all three games (Coin Runner, Coin Stack, Coin Match) share the same wallet." },
   { q: "How do surveys work?", a: "Our survey partners match you with short questionnaires. Complete them honestly and you'll be credited coins once the partner verifies your response." },
-  { q: "Why are ads required?", a: "Rewarded video ads are how we generate the revenue that funds your payouts — that's what keeps Coins Hub free." },
+  { q: "Why are ads required?", a: "Rewarded video ads are how we generate the revenue that funds your payouts, that's what keeps Coins Hub free." },
 ] as const;
 
 function FAQ() {
