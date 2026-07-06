@@ -135,7 +135,7 @@ function Hero() {
             </a>
             <a
               href="#download"
-              className="inline-flex items-center gap-2 rounded-full glass px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-full glass px-6 py-3.5 text-sm font-semibold text-foreground transition hover:opacity-90"
             >
               <Rocket className="h-4 w-4" />
               Start Earning Today
@@ -193,7 +193,7 @@ function Trust() {
             transition={{ delay: i * 0.08 }}
             className="text-center"
           >
-            <div className="mx-auto grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-primary/30 to-secondary/30">
+            <div className="mx-auto grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-primary to-secondary">
               <s.icon className="h-5 w-5 text-white" />
             </div>
             <p className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">
@@ -375,7 +375,7 @@ function WaysToEarn() {
       <motion.div variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }} className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
         {WAYS.map((w) => (
           <motion.div key={w.title} variants={fadeUp} whileHover={{ y: -6 }} className="glass gradient-border rounded-3xl p-6">
-            <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-primary/40 to-secondary/40">
+            <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-primary to-secondary">
               <w.icon className="h-5 w-5 text-white" />
             </div>
             <p className="mt-4 font-display text-base font-bold">{w.title}</p>
@@ -425,7 +425,7 @@ function Partners() {
             whileHover={{ y: -4 }}
             className="glass flex items-center gap-3 rounded-2xl px-4 py-4"
           >
-            <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary/30 to-secondary/30 font-display text-sm font-extrabold text-white">
+            <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary font-display text-sm font-extrabold text-white">
               {p[0]}
             </div>
             <span className="truncate text-sm font-semibold">{p}</span>
@@ -646,7 +646,7 @@ function Withdrawal() {
             <div className="absolute -top-3 -left-3 grid h-8 w-8 place-items-center rounded-full bg-gradient-to-br from-primary to-secondary text-xs font-bold text-white shadow-glow">
               {i + 1}
             </div>
-            <div className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-primary/40 to-secondary/40">
+            <div className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary">
               <s.icon className="h-5 w-5 text-white" />
             </div>
             <p className="mt-4 font-display text-base font-bold">{s.title}</p>
