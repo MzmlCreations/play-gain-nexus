@@ -238,7 +238,7 @@ function HowItWorks() {
               transition={{ delay: i * 0.08 }}
               className={`relative flex items-center md:w-1/2 ${i % 2 === 0 ? "md:pr-10" : "md:ml-auto md:pl-10"}`}
             >
-              <div className="glass-strong flex w-full items-start gap-4 rounded-2xl p-5">
+              <div className="neu-inset flex w-full items-start gap-4 rounded-2xl p-5 transition-all duration-300 hover:[box-shadow:9px_9px_18px_rgba(163,177,198,0.55),-9px_-9px_18px_rgba(255,255,255,0.75)]">
                 <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary shadow-glow">
                   <s.icon className="h-5 w-5 text-white" />
                 </div>
@@ -423,7 +423,7 @@ function Partners() {
             key={p}
             variants={fadeUp}
             whileHover={{ y: -4 }}
-            className="glass flex items-center gap-3 rounded-2xl px-4 py-4"
+            className="neu-inset flex items-center gap-3 rounded-2xl px-4 py-4"
           >
             <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary font-display text-sm font-extrabold text-white">
               {p[0]}
@@ -481,7 +481,7 @@ function Rewards() {
             viewport={{ once: true }}
             transition={{ delay: i * 0.05 }}
             whileHover={{ y: -6, scale: 1.03 }}
-            className="glass gradient-border flex flex-col items-center gap-3 rounded-2xl p-6"
+            className="neu-inset flex flex-col items-center gap-3 rounded-2xl p-6"
           >
             <div
               className="grid h-14 w-14 place-items-center rounded-2xl font-display text-xl font-extrabold text-white"
@@ -780,7 +780,7 @@ function FAQ() {
       <div className="mx-auto mt-12 max-w-3xl">
         <Accordion type="single" collapsible className="space-y-3">
           {FAQS.map((f, i) => (
-            <AccordionItem key={i} value={`i-${i}`} className="glass gradient-border overflow-hidden rounded-2xl border-none px-5">
+            <AccordionItem key={i} value={`i-${i}`} className="neu-inset overflow-hidden rounded-2xl border-none px-5">
               <AccordionTrigger className="py-5 text-left font-display text-base font-bold hover:no-underline [&>svg]:hidden">
                 <span className="flex-1 pr-4">{f.q}</span>
                 <ChevronDown className="h-5 w-5 shrink-0 text-muted-foreground transition-transform duration-200" />
