@@ -114,7 +114,7 @@ function PrivacyPage() {
                   className={`flex items-center gap-2 rounded-xl px-3 py-2 text-sm transition ${
                     active === s.id
                       ? "bg-gradient-to-r from-primary/30 to-secondary/20 text-white"
-                      : "text-muted-foreground hover:bg-white/5 hover:text-white"
+                      : "text-muted-foreground hover:bg-primary/10 hover:text-primary"
                   }`}
                 >
                   <s.icon className="h-4 w-4 shrink-0" />
@@ -128,7 +128,7 @@ function PrivacyPage() {
         {/* Content */}
         <div className="space-y-6">
           <Callout>
-            Coins Hub does <strong className="text-white">not</strong> require users to
+            Coins Hub does <strong className="text-foreground">not</strong> require users to
             deposit money, invest funds, purchase plans, or participate in gambling or
             betting. Users earn rewards only by engaging with free activities such as
             games, rewarded advertisements, surveys, and promotional offers provided by
@@ -287,7 +287,7 @@ function PrivacyPage() {
               .
             </p>
             <div className="mt-3 rounded-xl bg-white/5 p-4 text-sm">
-              <p className="font-semibold text-white">Coins Hub LLC</p>
+              <p className="font-semibold text-foreground">Coins Hub LLC</p>
               <p className="text-muted-foreground">
                 1021 E Lincolnway, Unit #1813
                 <br />
@@ -335,7 +335,7 @@ function Card({
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="glass-strong rounded-2xl border-l-4 border-accent p-5 text-sm text-white/90">
+    <div className="glass-strong rounded-2xl border-l-4 border-accent p-5 text-sm text-foreground/90">
       {children}
     </div>
   );

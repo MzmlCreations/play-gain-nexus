@@ -66,7 +66,7 @@ function TermsPage() {
                 <a
                   key={s.id}
                   href={`#${s.id}`}
-                  className="flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-muted-foreground transition hover:bg-white/5 hover:text-white"
+                  className="flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-muted-foreground transition hover:bg-primary/10 hover:text-primary"
                 >
                   <s.icon className="h-4 w-4 shrink-0" />
                   <span className="truncate">{s.title}</span>
@@ -85,7 +85,7 @@ function TermsPage() {
 
           <Card id="eligibility" icon={UserCheck} title="User Eligibility">
             <p>
-              You must be at least <strong className="text-white">18 years old</strong> to
+              You must be at least <strong className="text-foreground">18 years old</strong> to
               use Coins Hub. Only one account per person and one account per device is
               allowed. You must provide accurate registration information and keep it up
               to date.
@@ -112,11 +112,11 @@ function TermsPage() {
 
           <Card id="withdrawal" icon={Wallet} title="Withdrawal Policy">
             <p>
-              Withdrawals require a minimum balance of <strong className="text-white">5,000 coins ($5)</strong>.
-              The maximum withdrawal is <strong className="text-white">$500 per user per month</strong>.
+              Withdrawals require a minimum balance of <strong className="text-foreground">5,000 coins ($5)</strong>.
+              The maximum withdrawal is <strong className="text-foreground">$500 per user per month</strong>.
             </p>
             <p>
-              Your <strong className="text-white">first withdrawal</strong> requires a longer
+              Your <strong className="text-foreground">first withdrawal</strong> requires a longer
               processing period: coins earned in a given month become available for
               withdrawal two months later. All subsequent withdrawals follow the regular
               monthly schedule, coins earned in a month become available on the 15th of
@@ -168,7 +168,7 @@ function TermsPage() {
           </Card>
 
           <div className="glass rounded-2xl p-6 text-sm text-muted-foreground">
-            <div className="flex items-center gap-2 text-white">
+            <div className="flex items-center gap-2 text-foreground">
               <FileText className="h-4 w-4" />
               <p className="font-semibold">Questions about these terms?</p>
             </div>
@@ -220,7 +220,7 @@ function Card({
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="glass-strong rounded-2xl border-l-4 border-primary p-5 text-sm text-white/90">
+    <div className="glass-strong rounded-2xl border-l-4 border-primary p-5 text-sm text-foreground/90">
       {children}
     </div>
   );
