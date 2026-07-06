@@ -558,17 +558,17 @@ function CoinSystem() {
                 </span>
                 <Crown className="h-4 w-4 text-warning" />
               </div>
-              <p className="mt-3 text-sm font-semibold text-white">
+              <p className="mt-3 text-sm font-semibold text-foreground">
                 {row.countries.join(" · ")}
               </p>
               <div className="mt-4 flex items-center gap-6 text-xs text-muted-foreground">
                 <span className="flex items-center gap-1.5">
                   <Video className="h-3.5 w-3.5 text-secondary" />
-                  <span className="font-bold text-white">{row.coinsAd}</span> coins / ad
+                  <span className="font-bold text-foreground">{row.coinsAd}</span> coins / ad
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Gift className="h-3.5 w-3.5 text-accent" />
-                  <span className="font-bold text-white">{row.coinsOffer}</span> coins / offer
+                  <span className="font-bold text-foreground">{row.coinsOffer}</span> coins / offer
                 </span>
               </div>
             </motion.button>
@@ -607,7 +607,7 @@ function CoinSystem() {
           </div>
 
           <p className="mt-8 text-xs text-muted-foreground">
-            Withdraw from just <span className="font-bold text-white">5,000 coins ($5)</span>. Bonus coins added at higher thresholds.
+            Withdraw from just <span className="font-bold text-foreground">5,000 coins ($5)</span>. Bonus coins added at higher thresholds.
           </p>
         </motion.div>
       </div>
@@ -668,7 +668,7 @@ function Withdrawal() {
           <div>
             <p className="font-display text-lg font-bold">Important notice</p>
             <p className="mt-2 text-sm text-muted-foreground">
-              Your <strong className="text-white">first withdrawal</strong> requires a longer
+              Your <strong className="text-foreground">first withdrawal</strong> requires a longer
               processing period as described in the app policy — coins earned in a given month
               become available two months later. After your first withdrawal, all future
               payouts follow the regular monthly schedule (processed on the 15th of the
@@ -745,7 +745,7 @@ function Testimonials() {
                 <Star key={k} className="h-4 w-4 fill-warning text-warning" />
               ))}
             </div>
-            <p className="mt-4 text-sm text-white/90">"{r.quote}"</p>
+            <p className="mt-4 text-sm text-foreground/90">"{r.quote}"</p>
             <div className="mt-6 flex items-center gap-3">
               <div className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-primary to-secondary font-display font-bold text-white">
                 {r.name[0]}
@@ -816,28 +816,28 @@ function DownloadCTA() {
           }}
         />
         <div className="relative">
-          <div className="mx-auto inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold text-white/90">
+          <div className="mx-auto inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold text-foreground/90">
             <Award className="h-3.5 w-3.5 text-warning" />
             Join 100,000+ players
           </div>
           <h2 className="mt-4 font-display text-3xl font-extrabold sm:text-5xl">
             Start earning <span className="text-gradient">today</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-base text-white/90">
+          <p className="mx-auto mt-4 max-w-xl text-base text-foreground/90">
             Download Coins Hub and turn your free time into real rewards.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a href="#" className="inline-flex items-center gap-3 rounded-2xl bg-black px-6 py-3.5 text-left transition hover:scale-105">
               <Play className="h-6 w-6 fill-white text-white" />
               <span className="flex flex-col leading-tight">
-                <span className="text-[10px] text-white/70">GET IT ON</span>
+                <span className="text-[10px] text-muted-foreground">GET IT ON</span>
                 <span className="font-display text-base font-bold text-white">Google Play</span>
               </span>
             </a>
             <button disabled className="inline-flex cursor-not-allowed items-center gap-3 rounded-2xl bg-white/10 px-6 py-3.5 text-left opacity-70">
               <Sparkles className="h-6 w-6 text-white" />
               <span className="flex flex-col leading-tight">
-                <span className="text-[10px] text-white/70">COMING SOON</span>
+                <span className="text-[10px] text-muted-foreground">COMING SOON</span>
                 <span className="font-display text-base font-bold text-white">App Store</span>
               </span>
             </button>
