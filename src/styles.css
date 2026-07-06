@@ -13,8 +13,8 @@
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
 
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -37,46 +37,40 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-
-  --shadow-glow: 0 0 60px -10px color-mix(in oklab, var(--primary) 60%, transparent);
-  --shadow-glow-accent: 0 0 60px -10px color-mix(in oklab, var(--accent) 60%, transparent);
 }
 
 :root {
   --radius: 1rem;
 
-  --background: oklch(0.14 0.03 265);
-  --foreground: oklch(1 0 0);
-  --surface: oklch(0.2 0.03 265);
-  --card: oklch(0.2 0.03 265 / 0.5);
-  --card-foreground: oklch(1 0 0);
-  --popover: oklch(0.2 0.03 265);
-  --popover-foreground: oklch(1 0 0);
+  /* Neumorphic cool clay palette */
+  --background: #E0E5EC;
+  --foreground: #3D4852;
+  --surface: #E0E5EC;
+  --card: #E0E5EC;
+  --card-foreground: #3D4852;
+  --popover: #E0E5EC;
+  --popover-foreground: #3D4852;
 
-  --primary: oklch(0.6 0.24 295);          /* #7C3AED violet */
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.65 0.19 255);        /* #3B82F6 blue */
-  --secondary-foreground: oklch(1 0 0);
-  --accent: oklch(0.75 0.19 145);           /* #22C55E green */
-  --accent-foreground: oklch(0.14 0.03 265);
-  --warning: oklch(0.78 0.16 75);           /* #F59E0B amber */
+  --primary: #6C63FF;              /* soft violet accent */
+  --primary-foreground: #FFFFFF;
+  --secondary: #8B84FF;            /* accent light */
+  --secondary-foreground: #FFFFFF;
+  --accent: #38B2AC;               /* teal for success/positive */
+  --accent-foreground: #FFFFFF;
+  --warning: #F59E0B;
 
-  --muted: oklch(0.25 0.03 265);
-  --muted-foreground: oklch(0.78 0.02 260); /* #B8C1D1 */
+  --muted: #D1D9E6;
+  --muted-foreground: #6B7280;
 
-  --destructive: oklch(0.63 0.24 27);
-  --destructive-foreground: oklch(1 0 0);
+  --destructive: #E53E3E;
+  --destructive-foreground: #FFFFFF;
 
-  --border: oklch(1 0 0 / 0.08);
-  --input: oklch(1 0 0 / 0.1);
-  --ring: oklch(0.6 0.24 295);
+  --border: transparent;
+  --input: #E0E5EC;
+  --ring: #6C63FF;
 }
 
 @layer base {
-  * {
-    border-color: var(--color-border);
-  }
-
   html {
     scroll-behavior: smooth;
   }
@@ -91,25 +85,62 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: -0.02em;
+    color: var(--color-foreground);
   }
 }
 
+/* -------------------------------------------------------------------------- */
+/* Neumorphic Utilities                                                       */
+/* Same class names as before — retuned for the Soft UI system so downstream  */
+/* components auto-inherit the aesthetic.                                     */
+/* -------------------------------------------------------------------------- */
+
+/* Extruded card (previously "glass") */
 @utility glass {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(20px) saturate(140%);
+  background: #E0E5EC;
+  border: 1px solid transparent;
+  box-shadow:
+    9px 9px 18px rgba(163, 177, 198, 0.55),
+    -9px -9px 18px rgba(255, 255, 255, 0.75);
 }
 
+/* Stronger extrusion (previously "glass-strong") */
 @utility glass-strong {
-  background: rgba(17, 24, 39, 0.6);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(24px) saturate(160%);
+  background: #E0E5EC;
+  border: 1px solid transparent;
+  box-shadow:
+    12px 12px 24px rgba(163, 177, 198, 0.6),
+    -12px -12px 24px rgba(255, 255, 255, 0.8);
 }
 
+/* Pressed / inset well */
+@utility neu-inset {
+  background: #E0E5EC;
+  box-shadow:
+    inset 6px 6px 12px rgba(163, 177, 198, 0.6),
+    inset -6px -6px 12px rgba(255, 255, 255, 0.7);
+}
+
+@utility neu-inset-deep {
+  background: #E0E5EC;
+  box-shadow:
+    inset 10px 10px 20px rgba(163, 177, 198, 0.7),
+    inset -10px -10px 20px rgba(255, 255, 255, 0.75);
+}
+
+/* Small extrude for compact chips/icons */
+@utility neu-sm {
+  background: #E0E5EC;
+  box-shadow:
+    5px 5px 10px rgba(163, 177, 198, 0.55),
+    -5px -5px 10px rgba(255, 255, 255, 0.7);
+}
+
+/* Repurposed accent utilities so legacy classes stay coherent */
 @utility text-gradient {
-  background: linear-gradient(135deg, #7C3AED 0%, #3B82F6 50%, #22C55E 100%);
+  background: linear-gradient(135deg, #6C63FF 0%, #8B84FF 55%, #38B2AC 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -117,38 +148,37 @@
 
 @utility gradient-border {
   position: relative;
-  &::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    padding: 1px;
-    background: linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(59, 130, 246, 0.3), rgba(34, 197, 94, 0.4));
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-              mask-composite: exclude;
-    pointer-events: none;
-  }
 }
 
+/* Soft violet glow — used on primary CTAs; muted so it doesn't overpower  */
+@utility shadow-glow {
+  box-shadow:
+    9px 9px 18px rgba(108, 99, 255, 0.28),
+    -6px -6px 14px rgba(255, 255, 255, 0.75);
+}
+
+@utility shadow-glow-accent {
+  box-shadow:
+    9px 9px 18px rgba(56, 178, 172, 0.3),
+    -6px -6px 14px rgba(255, 255, 255, 0.75);
+}
+
+/* Ambient animation keyframes */
 @keyframes float-slow {
   0%, 100% { transform: translateY(0) translateX(0); }
-  50% { transform: translateY(-20px) translateX(10px); }
+  50% { transform: translateY(-16px) translateX(8px); }
 }
-
 @keyframes float-slower {
   0%, 100% { transform: translateY(0) translateX(0) scale(1); }
-  50% { transform: translateY(30px) translateX(-15px) scale(1.05); }
+  50% { transform: translateY(22px) translateX(-12px) scale(1.03); }
 }
-
-@keyframes gradient-rotate {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-
 @keyframes coin-spin {
   0% { transform: rotateY(0deg); }
   100% { transform: rotateY(360deg); }
+}
+@keyframes neu-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
 }
 
 @utility animate-float-slow {
@@ -157,9 +187,15 @@
 @utility animate-float-slower {
   animation: float-slower 12s ease-in-out infinite;
 }
-@utility animate-gradient-rotate {
-  animation: gradient-rotate 20s linear infinite;
-}
 @utility animate-coin-spin {
   animation: coin-spin 4s linear infinite;
+}
+@utility animate-neu-float {
+  animation: neu-float 3s ease-in-out infinite;
+}
+
+/* Selection uses soft violet */
+::selection {
+  background: rgba(108, 99, 255, 0.25);
+  color: #3D4852;
 }
