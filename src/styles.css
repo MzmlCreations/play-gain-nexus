@@ -13,8 +13,8 @@
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
 
-  --font-sans: "Karla", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -42,32 +42,32 @@
 :root {
   --radius: 1rem;
 
-  /* Noir & Gold — editorial luxury */
-  --background: #0a0a0a;
-  --foreground: #f5efe0;
-  --surface: #121212;
-  --card: #141414;
-  --card-foreground: #f5efe0;
-  --popover: #141414;
-  --popover-foreground: #f5efe0;
+  /* Neumorphic cool clay palette */
+  --background: #E0E5EC;
+  --foreground: #3D4852;
+  --surface: #E0E5EC;
+  --card: #E0E5EC;
+  --card-foreground: #3D4852;
+  --popover: #E0E5EC;
+  --popover-foreground: #3D4852;
 
-  --primary: #c9a84c;              /* signature gold */
-  --primary-foreground: #0a0a0a;
-  --secondary: #f0d78c;             /* soft gilt */
-  --secondary-foreground: #0a0a0a;
-  --accent: #b8863b;                /* antique bronze */
-  --accent-foreground: #0a0a0a;
-  --warning: #e8b84a;
+  --primary: #6C63FF;              /* soft violet accent */
+  --primary-foreground: #FFFFFF;
+  --secondary: #8B84FF;            /* accent light */
+  --secondary-foreground: #FFFFFF;
+  --accent: #38B2AC;               /* teal for success/positive */
+  --accent-foreground: #FFFFFF;
+  --warning: #F59E0B;
 
-  --muted: #1a1a1a;
-  --muted-foreground: #a89f8a;
+  --muted: #D1D9E6;
+  --muted-foreground: #6B7280;
 
-  --destructive: #b04a3a;
-  --destructive-foreground: #f5efe0;
+  --destructive: #E53E3E;
+  --destructive-foreground: #FFFFFF;
 
-  --border: rgba(201, 168, 76, 0.14);
-  --input: #1a1a1a;
-  --ring: #c9a84c;
+  --border: transparent;
+  --input: #E0E5EC;
+  --ring: #6C63FF;
 }
 
 @layer base {
@@ -81,65 +81,66 @@
     font-family: var(--font-sans);
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
-    background-image:
-      radial-gradient(1200px 600px at 15% -10%, rgba(201, 168, 76, 0.12), transparent 60%),
-      radial-gradient(900px 500px at 90% 10%, rgba(184, 134, 59, 0.10), transparent 65%);
-    background-attachment: fixed;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: -0.015em;
+    font-weight: 800;
+    letter-spacing: -0.02em;
     color: var(--color-foreground);
   }
 }
 
 /* -------------------------------------------------------------------------- */
-/* Luxury Surface Utilities — noir glass with gilded hairlines                */
-/* Legacy class names retained so existing components adopt the theme.        */
+/* Neumorphic Utilities                                                       */
+/* Same class names as before — retuned for the Soft UI system so downstream  */
+/* components auto-inherit the aesthetic.                                     */
 /* -------------------------------------------------------------------------- */
 
+/* Extruded card (previously "glass") */
 @utility glass {
-  background: linear-gradient(180deg, rgba(24, 20, 14, 0.72), rgba(14, 12, 10, 0.72));
-  border: 1px solid rgba(201, 168, 76, 0.16);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: #E0E5EC;
+  border: 1px solid transparent;
   box-shadow:
-    0 1px 0 rgba(240, 215, 140, 0.06) inset,
-    0 30px 60px -30px rgba(0, 0, 0, 0.9);
+    9px 9px 18px rgba(163, 177, 198, 0.55),
+    -9px -9px 18px rgba(255, 255, 255, 0.75);
 }
 
+/* Stronger extrusion (previously "glass-strong") */
 @utility glass-strong {
-  background: linear-gradient(180deg, rgba(28, 24, 16, 0.85), rgba(16, 14, 10, 0.85));
-  border: 1px solid rgba(201, 168, 76, 0.22);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background: #E0E5EC;
+  border: 1px solid transparent;
   box-shadow:
-    0 1px 0 rgba(240, 215, 140, 0.08) inset,
-    0 40px 80px -30px rgba(0, 0, 0, 0.95);
+    12px 12px 24px rgba(163, 177, 198, 0.6),
+    -12px -12px 24px rgba(255, 255, 255, 0.8);
 }
 
+/* Pressed / inset well */
 @utility neu-inset {
-  background: #0e0e0e;
-  border: 1px solid rgba(201, 168, 76, 0.10);
-  box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.75);
+  background: #E0E5EC;
+  box-shadow:
+    inset 6px 6px 12px rgba(163, 177, 198, 0.6),
+    inset -6px -6px 12px rgba(255, 255, 255, 0.7);
 }
 
 @utility neu-inset-deep {
-  background: #080808;
-  border: 1px solid rgba(201, 168, 76, 0.12);
-  box-shadow: inset 0 4px 20px rgba(0, 0, 0, 0.9);
+  background: #E0E5EC;
+  box-shadow:
+    inset 10px 10px 20px rgba(163, 177, 198, 0.7),
+    inset -10px -10px 20px rgba(255, 255, 255, 0.75);
 }
 
+/* Small extrude for compact chips/icons */
 @utility neu-sm {
-  background: rgba(20, 18, 12, 0.9);
-  border: 1px solid rgba(201, 168, 76, 0.16);
-  box-shadow: 0 10px 20px -12px rgba(0, 0, 0, 0.7);
+  background: #E0E5EC;
+  box-shadow:
+    5px 5px 10px rgba(163, 177, 198, 0.55),
+    -5px -5px 10px rgba(255, 255, 255, 0.7);
 }
 
+/* Repurposed accent utilities so legacy classes stay coherent */
 @utility text-gradient {
-  background: linear-gradient(135deg, #f5e6a8 0%, #c9a84c 45%, #8a6a24 100%);
+  background: linear-gradient(135deg, #6C63FF 0%, #8B84FF 55%, #38B2AC 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -149,17 +150,17 @@
   position: relative;
 }
 
+/* Soft violet glow — used on primary CTAs; muted so it doesn't overpower  */
 @utility shadow-glow {
   box-shadow:
-    0 0 0 1px rgba(201, 168, 76, 0.35),
-    0 20px 40px -12px rgba(201, 168, 76, 0.35),
-    0 8px 20px -8px rgba(0, 0, 0, 0.8);
+    9px 9px 18px rgba(108, 99, 255, 0.28),
+    -6px -6px 14px rgba(255, 255, 255, 0.75);
 }
 
 @utility shadow-glow-accent {
   box-shadow:
-    0 0 0 1px rgba(184, 134, 59, 0.35),
-    0 20px 40px -12px rgba(184, 134, 59, 0.3);
+    9px 9px 18px rgba(56, 178, 172, 0.3),
+    -6px -6px 14px rgba(255, 255, 255, 0.75);
 }
 
 /* Ambient animation keyframes */
@@ -179,10 +180,6 @@
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
 }
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
-}
 
 @utility animate-float-slow {
   animation: float-slow 8s ease-in-out infinite;
@@ -197,7 +194,8 @@
   animation: neu-float 3s ease-in-out infinite;
 }
 
+/* Selection uses soft violet */
 ::selection {
-  background: rgba(201, 168, 76, 0.35);
-  color: #0a0a0a;
+  background: rgba(108, 99, 255, 0.25);
+  color: #3D4852;
 }
