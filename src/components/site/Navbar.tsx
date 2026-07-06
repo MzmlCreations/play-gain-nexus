@@ -4,12 +4,12 @@ import { Coins, Menu, X, Play } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const links = [
-  { label: "Home", to: "/", hash: "" },
-  { label: "Features", to: "/", hash: "features" },
-  { label: "Games", to: "/", hash: "games" },
-  { label: "Rewards", to: "/", hash: "rewards" },
-  { label: "FAQ", to: "/", hash: "faq" },
-  { label: "Privacy", to: "/privacy", hash: "" },
+  { label: "Home", to: "/" },
+  { label: "Games", to: "/games" },
+  { label: "Rewards", to: "/rewards" },
+  { label: "How it works", to: "/how-it-works" },
+  { label: "FAQ", to: "/faq" },
+  { label: "Contact", to: "/contact" },
 ];
 
 export function Navbar() {
@@ -39,7 +39,7 @@ export function Navbar() {
               scrolled ? "shadow-glow" : ""
             }`}
           >
-            <Link to="/" className="group flex items-center gap-2">
+            <Link to="/" className="group flex items-center gap-2 shrink-0">
               <div className="relative grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary shadow-glow">
                 <Coins className="h-5 w-5 text-white" />
               </div>
@@ -48,16 +48,25 @@ export function Navbar() {
               </span>
             </Link>
 
-            <nav className="hidden items-center gap-1 lg:flex">
+            <nav className="hidden items-center gap-0.5 xl:flex">
               {links.map((l) => (
-                <a
+                <Link
                   key={l.label}
-                  href={l.to === "/" ? (l.hash ? `/#${l.hash}` : "/") : l.to}
-                  className="relative rounded-full px-4 py-2 text-sm font-medium text-muted-foreground transition hover:text-white"
+                  to={l.to}
+                  className="relative rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition hover:text-white"
+                  activeProps={{ className: "text-white" }}
+                  activeOptions={{ exact: true }}
                 >
                   {l.label}
-                </a>
+                </Link>
               ))}
+              <Link
+                to="/privacy"
+                className="rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition hover:text-white"
+                activeProps={{ className: "text-white" }}
+              >
+                Privacy
+              </Link>
             </nav>
 
             <div className="flex items-center gap-2">
@@ -70,7 +79,7 @@ export function Navbar() {
               </a>
               <button
                 aria-label="Menu"
-                className="grid h-10 w-10 place-items-center rounded-xl glass lg:hidden"
+                className="grid h-10 w-10 place-items-center rounded-xl glass xl:hidden"
                 onClick={() => setOpen(true)}
               >
                 <Menu className="h-5 w-5" />
@@ -83,7 +92,7 @@ export function Navbar() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-[60] lg:hidden"
+            className="fixed inset-0 z-[60] xl:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -112,18 +121,22 @@ export function Navbar() {
                 </button>
               </div>
               <nav className="mt-8 flex flex-col gap-1">
-                {links.map((l, i) => (
-                  <motion.a
+                {[...links, { label: "Privacy", to: "/privacy" }].map((l, i) => (
+                  <motion.div
                     key={l.label}
-                    href={l.to === "/" ? (l.hash ? `/#${l.hash}` : "/") : l.to}
-                    onClick={() => setOpen(false)}
                     initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: i * 0.05 }}
-                    className="rounded-xl px-4 py-3 text-base font-medium text-muted-foreground hover:bg-white/5 hover:text-white"
+                    transition={{ delay: i * 0.04 }}
                   >
-                    {l.label}
-                  </motion.a>
+                    <Link
+                      to={l.to}
+                      onClick={() => setOpen(false)}
+                      className="block rounded-xl px-4 py-3 text-base font-medium text-muted-foreground hover:bg-white/5 hover:text-white"
+                      activeProps={{ className: "bg-white/10 text-white" }}
+                    >
+                      {l.label}
+                    </Link>
+                  </motion.div>
                 ))}
                 <a
                   href="#download"
