@@ -63,7 +63,7 @@ function ContactPage() {
             Cheyenne, WY 82001
           </InfoCard>
           <InfoCard icon={Clock} title="Business Hours">
-            Mon | Fri · 9:00 | 18:00 (UTC)
+            Mon to Fri · 9:00 to 18:00 (UTC)
             <br />
             Weekend: limited support
           </InfoCard>
