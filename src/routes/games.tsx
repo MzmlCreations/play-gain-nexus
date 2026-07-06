@@ -107,7 +107,7 @@ function GamesPage() {
                   </a>
                   <Link
                     to="/rewards"
-                    className="inline-flex items-center gap-2 rounded-full glass px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                    className="inline-flex items-center gap-2 rounded-full glass px-5 py-3 text-sm font-semibold text-foreground transition hover:text-primary"
                   >
                     View rewards <ArrowRight className="h-4 w-4" />
                   </Link>
