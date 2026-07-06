@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "play games earn rewards, rewarded ads app, earn coins app, survey rewards, offerwall app, gaming rewards, Coins Hub",
       },
       { name: "author", content: "Coins Hub LLC" },
-      { name: "theme-color", content: "#E0E5EC" },
+      { name: "theme-color", content: "#0a0a0a" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Coins Hub" },
       { property: "og:title", content: "Coins Hub – Play Games & Earn Rewards | No Investment Required" },
@@ -114,7 +114,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Karla:wght@300;400;500;600;700&display=swap",
       },
     ],
     scripts: [
