@@ -53,8 +53,8 @@ export function Navbar() {
                 <Link
                   key={l.label}
                   to={l.to}
-                  className="relative rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition hover:text-white"
-                  activeProps={{ className: "text-white" }}
+                  className="relative rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                  activeProps={{ className: "text-primary" }}
                   activeOptions={{ exact: true }}
                 >
                   {l.label}
@@ -62,12 +62,13 @@ export function Navbar() {
               ))}
               <Link
                 to="/privacy"
-                className="rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition hover:text-white"
-                activeProps={{ className: "text-white" }}
+                className="rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                activeProps={{ className: "text-primary" }}
               >
                 Privacy
               </Link>
             </nav>
+
 
             <div className="flex items-center gap-2">
               <a
@@ -131,11 +132,12 @@ export function Navbar() {
                     <Link
                       to={l.to}
                       onClick={() => setOpen(false)}
-                      className="block rounded-xl px-4 py-3 text-base font-medium text-muted-foreground hover:bg-white/5 hover:text-white"
-                      activeProps={{ className: "bg-white/10 text-white" }}
+                      className="block rounded-xl px-4 py-3 text-base font-medium text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
+                      activeProps={{ className: "bg-primary/10 text-primary" }}
                     >
                       {l.label}
                     </Link>
+
                   </motion.div>
                 ))}
                 <a
