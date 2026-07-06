@@ -53,7 +53,7 @@ export function Footer() {
                   key={i}
                   href="#"
                   aria-label="social"
-                  className="grid h-10 w-10 place-items-center rounded-xl glass transition hover:bg-white/10 hover:text-primary"
+                  className="grid h-10 w-10 place-items-center rounded-xl glass transition hover:text-primary hover:-translate-y-0.5"
                 >
                   <Icon className="h-4 w-4" />
                 </motion.a>

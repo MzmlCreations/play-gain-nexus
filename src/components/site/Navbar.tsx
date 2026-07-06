@@ -98,7 +98,7 @@ export function Navbar() {
             exit={{ opacity: 0 }}
           >
             <div
-              className="absolute inset-0 bg-black/60 backdrop-blur-sm"
+              className="absolute inset-0 bg-[#3D4852]/40 backdrop-blur-sm"
               onClick={() => setOpen(false)}
             />
             <motion.div
