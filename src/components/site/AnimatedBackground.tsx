@@ -1,69 +1,56 @@
 import { motion } from "framer-motion";
 
+/**
+ * Neumorphic ambient background — soft cool-grey clay surface with subtle
+ * highlight/shadow blobs. Everything is molded from the same #E0E5EC base.
+ */
 export function AnimatedBackground() {
   return (
     <div
       aria-hidden
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
-      style={{ backgroundColor: "#070B14" }}
+      style={{ backgroundColor: "#E0E5EC" }}
     >
-      {/* Base radial gradients */}
+      {/* Very soft light source (top-left) */}
       <div
-        className="absolute inset-0 opacity-70"
+        className="absolute -top-40 -left-40 h-[36rem] w-[36rem] rounded-full"
         style={{
           background:
-            "radial-gradient(1200px 600px at 10% -10%, rgba(124,58,237,0.25), transparent 60%), radial-gradient(1000px 500px at 90% 10%, rgba(59,130,246,0.2), transparent 60%), radial-gradient(900px 500px at 50% 100%, rgba(34,197,94,0.15), transparent 60%)",
+            "radial-gradient(circle, rgba(255,255,255,0.9), rgba(255,255,255,0) 60%)",
+          filter: "blur(60px)",
+        }}
+      />
+      {/* Cool shadow pool (bottom-right) */}
+      <div
+        className="absolute -bottom-40 -right-40 h-[40rem] w-[40rem] rounded-full"
+        style={{
+          background:
+            "radial-gradient(circle, rgba(163,177,198,0.35), rgba(163,177,198,0) 60%)",
+          filter: "blur(80px)",
         }}
       />
 
-      {/* Floating orbs */}
+      {/* Two subtle violet/teal color hints for warmth (kept very low opacity) */}
       <motion.div
-        className="absolute -top-32 -left-20 h-96 w-96 rounded-full blur-3xl"
-        style={{ background: "radial-gradient(circle, rgba(124,58,237,0.4), transparent 70%)" }}
-        animate={{ y: [0, 40, 0], x: [0, 30, 0] }}
-        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        className="absolute top-1/3 -right-24 h-[28rem] w-[28rem] rounded-full blur-3xl"
-        style={{ background: "radial-gradient(circle, rgba(59,130,246,0.35), transparent 70%)" }}
-        animate={{ y: [0, -50, 0], x: [0, -20, 0] }}
-        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        className="absolute bottom-0 left-1/3 h-80 w-80 rounded-full blur-3xl"
-        style={{ background: "radial-gradient(circle, rgba(34,197,94,0.3), transparent 70%)" }}
-        animate={{ y: [0, -30, 0], x: [0, 40, 0] }}
+        className="absolute top-1/3 left-1/4 h-96 w-96 rounded-full"
+        style={{
+          background:
+            "radial-gradient(circle, rgba(108,99,255,0.10), transparent 65%)",
+          filter: "blur(60px)",
+        }}
+        animate={{ y: [0, 30, 0], x: [0, 20, 0] }}
         transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
       />
-
-      {/* Grid overlay */}
-      <div
-        className="absolute inset-0 opacity-[0.04]"
+      <motion.div
+        className="absolute bottom-1/4 right-1/3 h-[28rem] w-[28rem] rounded-full"
         style={{
-          backgroundImage:
-            "linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)",
-          backgroundSize: "60px 60px",
+          background:
+            "radial-gradient(circle, rgba(56,178,172,0.10), transparent 65%)",
+          filter: "blur(70px)",
         }}
+        animate={{ y: [0, -30, 0], x: [0, -15, 0] }}
+        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
       />
-
-      {/* Particles */}
-      {Array.from({ length: 18 }).map((_, i) => (
-        <motion.span
-          key={i}
-          className="absolute h-1 w-1 rounded-full bg-white/60"
-          style={{
-            top: `${(i * 53) % 100}%`,
-            left: `${(i * 37) % 100}%`,
-          }}
-          animate={{ y: [0, -20, 0], opacity: [0.2, 0.9, 0.2] }}
-          transition={{
-            duration: 5 + (i % 5),
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: i * 0.3,
-          }}
-        />
-      ))}
     </div>
   );
 }
