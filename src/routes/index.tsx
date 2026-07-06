@@ -802,43 +802,51 @@ function DownloadCTA() {
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-60px" }}
-        className="relative overflow-hidden rounded-[2.5rem] border border-white/10 p-8 sm:p-14 text-center"
-        style={{
-          background:
-            "linear-gradient(135deg, rgba(124,58,237,0.35), rgba(59,130,246,0.25), rgba(34,197,94,0.25))",
-        }}
+        className="glass-strong relative overflow-hidden rounded-[2.5rem] p-8 sm:p-14 text-center"
       >
+        {/* Soft accent wash */}
         <div
-          className="pointer-events-none absolute inset-0 opacity-40"
+          className="pointer-events-none absolute inset-0"
           style={{
-            backgroundImage:
-              "radial-gradient(circle at 20% 20%, rgba(255,255,255,0.2), transparent 40%), radial-gradient(circle at 80% 80%, rgba(0,0,0,0.3), transparent 50%)",
+            background:
+              "radial-gradient(circle at 20% 20%, rgba(108,99,255,0.12), transparent 55%), radial-gradient(circle at 80% 80%, rgba(56,178,172,0.12), transparent 55%)",
           }}
         />
         <div className="relative">
-          <div className="mx-auto inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold text-foreground/90">
+          <div className="mx-auto inline-flex items-center gap-2 rounded-full neu-sm px-4 py-1.5 text-xs font-semibold text-muted-foreground">
             <Award className="h-3.5 w-3.5 text-warning" />
             Join 100,000+ players
           </div>
           <h2 className="mt-4 font-display text-3xl font-extrabold sm:text-5xl">
             Start earning <span className="text-gradient">today</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-base text-foreground/90">
+          <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
             Download Coins Hub and turn your free time into real rewards.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <a href="#" className="inline-flex items-center gap-3 rounded-2xl bg-black px-6 py-3.5 text-left transition hover:scale-105">
+            <a
+              href="#"
+              className="inline-flex items-center gap-3 rounded-2xl px-6 py-3.5 text-left text-white transition hover:-translate-y-0.5"
+              style={{
+                background: "linear-gradient(135deg, #3D4852, #1F2933)",
+                boxShadow:
+                  "9px 9px 18px rgba(163,177,198,0.55), -9px -9px 18px rgba(255,255,255,0.7)",
+              }}
+            >
               <Play className="h-6 w-6 fill-white text-white" />
               <span className="flex flex-col leading-tight">
-                <span className="text-[10px] text-muted-foreground">GET IT ON</span>
+                <span className="text-[10px] text-white/70">GET IT ON</span>
                 <span className="font-display text-base font-bold text-white">Google Play</span>
               </span>
             </a>
-            <button disabled className="inline-flex cursor-not-allowed items-center gap-3 rounded-2xl bg-white/10 px-6 py-3.5 text-left opacity-70">
-              <Sparkles className="h-6 w-6 text-white" />
+            <button
+              disabled
+              className="inline-flex cursor-not-allowed items-center gap-3 rounded-2xl neu-inset px-6 py-3.5 text-left text-foreground opacity-80"
+            >
+              <Sparkles className="h-6 w-6 text-primary" />
               <span className="flex flex-col leading-tight">
                 <span className="text-[10px] text-muted-foreground">COMING SOON</span>
-                <span className="font-display text-base font-bold text-white">App Store</span>
+                <span className="font-display text-base font-bold">App Store</span>
               </span>
             </button>
           </div>
