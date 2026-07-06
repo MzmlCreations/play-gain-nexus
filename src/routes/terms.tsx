@@ -20,7 +20,7 @@ export const Route = createFileRoute("/terms")({
       {
         name: "description",
         content:
-          "Coins Hub Terms & Conditions — user eligibility, fair use, reward rules, withdrawal policy, fraud prevention, account suspension, IP and liability.",
+          "Coins Hub Terms & Conditions, user eligibility, fair use, reward rules, withdrawal policy, fraud prevention, account suspension, IP and liability.",
       },
       { property: "og:title", content: "Terms & Conditions | Coins Hub" },
       { property: "og:url", content: "/terms" },
@@ -79,7 +79,7 @@ function TermsPage() {
         <div className="space-y-6">
           <Callout>
             By using Coins Hub, you agree to these Terms & Conditions. Please read them
-            carefully — they define your rights and responsibilities as a user, and ours
+            carefully, they define your rights and responsibilities as a user, and ours
             as a service provider.
           </Callout>
 
@@ -119,7 +119,7 @@ function TermsPage() {
               Your <strong className="text-white">first withdrawal</strong> requires a longer
               processing period: coins earned in a given month become available for
               withdrawal two months later. All subsequent withdrawals follow the regular
-              monthly schedule — coins earned in a month become available on the 15th of
+              monthly schedule, coins earned in a month become available on the 15th of
               the following month.
             </p>
             <p>
@@ -177,7 +177,7 @@ function TermsPage() {
               <a href="mailto:privacy@coinhub.com" className="text-primary underline">
                 privacy@coinhub.com
               </a>{" "}
-              — Coins Hub LLC, 1021 E Lincolnway, Unit #1813, Cheyenne, WY 82001.
+             , Coins Hub LLC, 1021 E Lincolnway, Unit #1813, Cheyenne, WY 82001.
             </p>
           </div>
         </div>

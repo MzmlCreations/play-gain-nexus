@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 /**
- * Neumorphic ambient background — soft cool-grey clay surface with subtle
+ * Neumorphic ambient background, soft cool-grey clay surface with subtle
  * highlight/shadow blobs. Everything is molded from the same #E0E5EC base.
  */
 export function AnimatedBackground() {

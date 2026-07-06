@@ -6,7 +6,7 @@ import { HOW_STEPS, WAYS } from "./index";
 export const Route = createFileRoute("/how-it-works")({
   head: () => ({
     meta: [
-      { title: "How Coins Hub Works — Step by Step Guide" },
+      { title: "How Coins Hub Works, Step by Step Guide" },
       {
         name: "description",
         content:

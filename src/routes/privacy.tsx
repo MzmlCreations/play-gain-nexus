@@ -26,14 +26,14 @@ export const Route = createFileRoute("/privacy")({
       {
         name: "description",
         content:
-          "Coins Hub Privacy Policy — what data we collect, how we use it, third-party providers, GDPR and CCPA rights.",
+          "Coins Hub Privacy Policy, what data we collect, how we use it, third-party providers, GDPR and CCPA rights.",
       },
       { property: "og:title", content: "Privacy Policy | Coins Hub" },
       { property: "og:url", content: "/privacy" },
       {
         property: "og:description",
         content:
-          "Read the Coins Hub Privacy Policy — no deposits, no gambling. Learn how we protect your data.",
+          "Read the Coins Hub Privacy Policy, no deposits, no gambling. Learn how we protect your data.",
       },
     ],
     links: [{ rel: "canonical", href: "/privacy" }],
@@ -257,7 +257,7 @@ function PrivacyPage() {
           <Card id="links" icon={Link2} title="Third Party Links">
             <p>
               The app may contain links or integrations to third-party services. Their
-              privacy practices are governed by their own policies — we encourage you to
+              privacy practices are governed by their own policies, we encourage you to
               review them.
             </p>
           </Card>
