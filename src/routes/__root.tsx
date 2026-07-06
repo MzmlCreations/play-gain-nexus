@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "play games earn rewards, rewarded ads app, earn coins app, survey rewards, offerwall app, gaming rewards, Coins Hub",
       },
       { name: "author", content: "Coins Hub LLC" },
-      { name: "theme-color", content: "#070B14" },
+      { name: "theme-color", content: "#E0E5EC" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Coins Hub" },
       { property: "og:title", content: "Coins Hub – Play Games & Earn Rewards | No Investment Required" },
