@@ -452,16 +452,16 @@ function Rewards() {
   return (
     <Section id="rewards" className="relative">
       {/* Floating coins */}
-      {[
-        { top: "10%", left: "5%", d: 0 },
-        { top: "20%", right: "10%", d: 1 },
-        { bottom: "20%", left: "8%", d: 2 },
-        { bottom: "10%", right: "5%", d: 0.5 },
-      ].map((p, i) => (
+      {([
+        { style: { top: "10%", left: "5%" }, d: 0 },
+        { style: { top: "20%", right: "10%" }, d: 1 },
+        { style: { bottom: "20%", left: "8%" }, d: 2 },
+        { style: { bottom: "10%", right: "5%" }, d: 0.5 },
+      ] as const).map((p, i) => (
         <motion.div
           key={i}
           className="pointer-events-none absolute grid h-12 w-12 place-items-center rounded-full bg-gradient-to-br from-warning to-primary shadow-glow"
-          style={p as React.CSSProperties}
+          style={p.style}
           animate={{ y: [0, -20, 0], rotate: [0, 20, 0] }}
           transition={{ duration: 6, repeat: Infinity, delay: p.d, ease: "easeInOut" }}
         >
