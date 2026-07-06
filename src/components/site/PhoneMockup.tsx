@@ -181,16 +181,17 @@ function FloatingIcon({
 }) {
   return (
     <motion.div
-      className={`absolute grid h-12 w-12 place-items-center rounded-2xl ${className ?? ""}`}
+      className={`absolute grid h-12 w-12 place-items-center rounded-2xl will-change-transform ${className ?? ""}`}
       style={{
         background: "#E0E5EC",
         boxShadow:
           "6px 6px 12px rgba(163,177,198,0.65), -6px -6px 12px rgba(255,255,255,0.85)",
       }}
-      animate={{ y: [0, -10, 0], rotate: [0, 5, 0] }}
-      transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay }}
+      animate={{ y: [0, -10, 0] }}
+      transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay }}
     >
       <Icon className="h-5 w-5" />
     </motion.div>
+
   );
 }
