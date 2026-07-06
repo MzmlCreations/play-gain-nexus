@@ -30,7 +30,7 @@ const cols = [
 
 export function Footer() {
   return (
-    <footer className="relative mt-24 border-t border-white/5">
+    <footer className="relative mt-24 border-t border-border">
       <div className="mx-auto max-w-7xl px-4 py-16">
         <div className="grid gap-10 md:grid-cols-4">
           <div>
@@ -67,7 +67,7 @@ export function Footer() {
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
                 {c.items.map((it) => (
                   <li key={it.label}>
-                    <Link to={it.to} className="hover:text-white transition">
+                    <Link to={it.to} className="hover:text-primary transition">
                       {it.label}
                     </Link>
                   </li>
@@ -77,7 +77,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-8 text-xs text-muted-foreground md:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 text-xs text-muted-foreground md:flex-row">
           <p>© {new Date().getFullYear()} Coins Hub LLC. All rights reserved.</p>
           <p>Made with love for players worldwide 🎮</p>
         </div>

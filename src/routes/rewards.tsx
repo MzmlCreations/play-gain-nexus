@@ -96,7 +96,7 @@ function RewardsPage() {
           {TIERS.map((t) => (
             <div
               key={t.tier}
-              className="grid grid-cols-[80px_1fr_100px_100px] items-center gap-4 border-b border-white/5 px-6 py-5 last:border-b-0 hover:bg-white/[0.03]"
+              className="grid grid-cols-[80px_1fr_100px_100px] items-center gap-4 border-b border-border px-6 py-5 last:border-b-0 hover:bg-primary/5"
             >
               <span className={`inline-flex w-fit rounded-full bg-gradient-to-r ${t.accent} px-3 py-1 text-[11px] font-bold text-white`}>
                 {t.tier}
