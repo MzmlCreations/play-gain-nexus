@@ -13,7 +13,6 @@ import {
   Gift,
   Trophy,
   Users,
-  Star,
   Shield,
   Zap,
   Globe,
