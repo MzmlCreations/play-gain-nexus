@@ -825,7 +825,7 @@ function DownloadCTA() {
         <div className="relative">
           <div className="mx-auto inline-flex items-center gap-2 rounded-full neu-sm px-4 py-1.5 text-xs font-semibold text-muted-foreground">
             <Award className="h-3.5 w-3.5 text-warning" />
-            Join 100,000+ players
+            Free to download, no deposits
           </div>
           <h2 className="mt-4 font-display text-3xl font-extrabold sm:text-5xl">
             Start earning <span className="text-gradient">today</span>
