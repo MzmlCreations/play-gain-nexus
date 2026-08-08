@@ -166,20 +166,20 @@ function Hero() {
   );
 }
 
-/* --------------------------------- TRUST ---------------------------------- */
+/* --------------------------------- FACTS ---------------------------------- */
 function Trust() {
-  const stats = [
-    { icon: Download, value: 100000, suffix: "+", label: "Downloads" },
-    { icon: Star, value: 49, label: "★ Rating", format: (v: number) => (v / 10).toFixed(1) },
-    { icon: Gift, value: 1000000, suffix: "+", label: "Rewards Paid" },
-    { icon: Globe, value: 50, suffix: "+", label: "Countries" },
-    { icon: Shield, value: 100, suffix: "%", label: "Secure Platform" },
+  const facts = [
+    { icon: Gamepad2, value: "3", label: "Games in one app" },
+    { icon: Video, value: "25 / day", label: "Rewarded ads per game" },
+    { icon: Coins, value: "1,000 = $1", label: "Coin conversion rate" },
+    { icon: Globe, value: "12", label: "Offerwall partners" },
+    { icon: Shield, value: "$0", label: "Deposit required" },
   ];
 
   return (
     <Section className="!py-12">
       <div className="glass-strong grid grid-cols-2 gap-6 rounded-3xl p-6 sm:p-10 md:grid-cols-5">
-        {stats.map((s, i) => (
+        {facts.map((s, i) => (
           <motion.div
             key={s.label}
             initial={{ opacity: 0, y: 20 }}
@@ -191,9 +191,7 @@ function Trust() {
             <div className="mx-auto grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-primary to-secondary">
               <s.icon className="h-5 w-5 text-white" />
             </div>
-            <p className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">
-              {s.format ? s.format(s.value) : <AnimatedCounter value={s.value} suffix={s.suffix} />}
-            </p>
+            <p className="mt-3 font-display text-xl font-extrabold sm:text-2xl">{s.value}</p>
             <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{s.label}</p>
           </motion.div>
         ))}
