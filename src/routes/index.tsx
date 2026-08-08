@@ -32,6 +32,7 @@ import {
   Flame,
   Blocks,
   Puzzle,
+  Clock,
 } from "lucide-react";
 import {
   Accordion,
@@ -41,7 +42,6 @@ import {
 } from "@/components/ui/accordion";
 import { Section, SectionHeader } from "@/components/site/Section";
 import { PhoneMockup } from "@/components/site/PhoneMockup";
-import { AnimatedCounter } from "@/components/site/AnimatedCounter";
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 
