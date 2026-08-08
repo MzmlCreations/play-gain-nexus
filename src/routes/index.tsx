@@ -146,16 +146,11 @@ function Hero() {
             variants={fadeUp}
             className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs text-muted-foreground lg:justify-start"
           >
-            <div className="flex items-center gap-1.5">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-warning text-warning" />
-                ))}
-              </div>
-              <span>4.9 rating</span>
-            </div>
             <span className="flex items-center gap-1.5">
-              <Users className="h-4 w-4 text-secondary" /> 100K+ downloads
+              <Gamepad2 className="h-4 w-4 text-primary" /> 3 games in 1 app
+            </span>
+            <span className="flex items-center gap-1.5">
+              <Gift className="h-4 w-4 text-secondary" /> Free to play
             </span>
             <span className="flex items-center gap-1.5">
               <Shield className="h-4 w-4 text-accent" /> Safe & Secure
