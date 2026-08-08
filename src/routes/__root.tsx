@@ -130,11 +130,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           name: "Coins Hub",
           operatingSystem: "ANDROID, IOS",
           applicationCategory: "GameApplication",
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.8",
-            ratingCount: "100000",
-          },
           offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           publisher: { "@type": "Organization", name: "Coins Hub LLC" },
         }),

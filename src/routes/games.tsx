@@ -62,7 +62,7 @@ function GamesPage() {
                       {g.genre}
                     </span>
                     <div className="flex items-center gap-1 rounded-full bg-black/30 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
-                      <Star className="h-3 w-3 fill-warning text-warning" /> 4.8
+                      <Star className="h-3 w-3 fill-warning text-warning" /> Free to play
                     </div>
                   </div>
                   <motion.div

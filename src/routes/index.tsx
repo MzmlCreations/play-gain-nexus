@@ -13,7 +13,6 @@ import {
   Gift,
   Trophy,
   Users,
-  Star,
   Shield,
   Zap,
   Globe,
@@ -32,6 +31,7 @@ import {
   Flame,
   Blocks,
   Puzzle,
+  Clock,
 } from "lucide-react";
 import {
   Accordion,
@@ -41,7 +41,6 @@ import {
 } from "@/components/ui/accordion";
 import { Section, SectionHeader } from "@/components/site/Section";
 import { PhoneMockup } from "@/components/site/PhoneMockup";
-import { AnimatedCounter } from "@/components/site/AnimatedCounter";
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 
@@ -146,16 +145,11 @@ function Hero() {
             variants={fadeUp}
             className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs text-muted-foreground lg:justify-start"
           >
-            <div className="flex items-center gap-1.5">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-warning text-warning" />
-                ))}
-              </div>
-              <span>4.9 rating</span>
-            </div>
             <span className="flex items-center gap-1.5">
-              <Users className="h-4 w-4 text-secondary" /> 100K+ downloads
+              <Gamepad2 className="h-4 w-4 text-primary" /> 3 games in 1 app
+            </span>
+            <span className="flex items-center gap-1.5">
+              <Gift className="h-4 w-4 text-secondary" /> Free to play
             </span>
             <span className="flex items-center gap-1.5">
               <Shield className="h-4 w-4 text-accent" /> Safe & Secure
@@ -171,20 +165,20 @@ function Hero() {
   );
 }
 
-/* --------------------------------- TRUST ---------------------------------- */
+/* --------------------------------- FACTS ---------------------------------- */
 function Trust() {
-  const stats = [
-    { icon: Download, value: 100000, suffix: "+", label: "Downloads" },
-    { icon: Star, value: 49, label: "★ Rating", format: (v: number) => (v / 10).toFixed(1) },
-    { icon: Gift, value: 1000000, suffix: "+", label: "Rewards Paid" },
-    { icon: Globe, value: 50, suffix: "+", label: "Countries" },
-    { icon: Shield, value: 100, suffix: "%", label: "Secure Platform" },
+  const facts = [
+    { icon: Gamepad2, value: "3", label: "Games in one app" },
+    { icon: Video, value: "25 / day", label: "Rewarded ads per game" },
+    { icon: Coins, value: "1,000 = $1", label: "Coin conversion rate" },
+    { icon: Globe, value: "12", label: "Offerwall partners" },
+    { icon: Shield, value: "$0", label: "Deposit required" },
   ];
 
   return (
     <Section className="!py-12">
       <div className="glass-strong grid grid-cols-2 gap-6 rounded-3xl p-6 sm:p-10 md:grid-cols-5">
-        {stats.map((s, i) => (
+        {facts.map((s, i) => (
           <motion.div
             key={s.label}
             initial={{ opacity: 0, y: 20 }}
@@ -196,9 +190,7 @@ function Trust() {
             <div className="mx-auto grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-primary to-secondary">
               <s.icon className="h-5 w-5 text-white" />
             </div>
-            <p className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">
-              {s.format ? s.format(s.value) : <AnimatedCounter value={s.value} suffix={s.suffix} />}
-            </p>
+            <p className="mt-3 font-display text-xl font-extrabold sm:text-2xl">{s.value}</p>
             <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{s.label}</p>
           </motion.div>
         ))}
@@ -716,45 +708,63 @@ function Security() {
   );
 }
 
-/* ------------------------------ TESTIMONIALS ----------------------------- */
+/* ------------------------------ OUR PROMISE ------------------------------ */
 function Testimonials() {
-  const reviews = [
-    { name: "Sarah K.", role: "Casual player", quote: "The most fun way to spend my breaks. Cashed out my first $10 in a week!" },
-    { name: "Diego R.", role: "Gamer", quote: "Love the game selection. Feels premium and totally free." },
-    { name: "Mei L.", role: "Student", quote: "Perfect for filling downtime. The interface is beautiful." },
-    { name: "Amir H.", role: "Freelancer", quote: "Withdrawals are surprisingly quick after the first one. Big thumbs up." },
-    { name: "Priya S.", role: "Reviewer", quote: "Trusted partners and no shady stuff. That matters." },
-    { name: "Tom W.", role: "Player", quote: "The daily rewards keep me coming back every day." },
+  const promises = [
+    {
+      icon: Shield,
+      title: "No fake numbers",
+      desc: "We are a new startup, so we do not publish invented download counts or reviews. Everything you read here is verifiable inside the app.",
+    },
+    {
+      icon: Coins,
+      title: "Transparent coin rate",
+      desc: "1,000 coins equals $1. The rate is shown on the withdrawal screen before you confirm any redemption.",
+    },
+    {
+      icon: Video,
+      title: "Ads fund the rewards",
+      desc: "Rewarded video and offerwall revenue is what pays you. No deposits, no purchases, no investment of any kind.",
+    },
+    {
+      icon: Clock,
+      title: "Clear payout timeline",
+      desc: "The first withdrawal is processed in about two months, then payouts follow the monthly schedule on the 15th.",
+    },
+    {
+      icon: Globe,
+      title: "Named partners only",
+      desc: "We work with established networks such as IronSource, Tapjoy and AdGem, and we list every partner on this site.",
+    },
+    {
+      icon: Users,
+      title: "Feedback shapes v1",
+      desc: "Early users can write to our support inbox and directly influence what we build next.",
+    },
   ];
 
   return (
     <Section>
-      <SectionHeader eyebrow="Testimonials" title={<>Loved by <span className="text-gradient">100,000+ players</span></>} />
+      <SectionHeader
+        eyebrow="Our promise"
+        title={<>Honest by <span className="text-gradient">design</span></>}
+        subtitle="Coins Hub is a new startup. Instead of stock testimonials, here is exactly what we commit to."
+      />
       <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {reviews.map((r, i) => (
+        {promises.map((p, i) => (
           <motion.div
-            key={r.name}
+            key={p.title}
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.06 }}
             className="glass gradient-border rounded-3xl p-6"
           >
-            <div className="flex gap-1">
-              {[...Array(5)].map((_, k) => (
-                <Star key={k} className="h-4 w-4 fill-warning text-warning" />
-              ))}
+            <div className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-primary to-secondary">
+              <p.icon className="h-5 w-5 text-white" />
             </div>
-            <p className="mt-4 text-sm text-foreground/90">"{r.quote}"</p>
-            <div className="mt-6 flex items-center gap-3">
-              <div className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-primary to-secondary font-display font-bold text-white">
-                {r.name[0]}
-              </div>
-              <div className="min-w-0">
-                <p className="truncate text-sm font-semibold">{r.name}</p>
-                <p className="truncate text-xs text-muted-foreground">{r.role}</p>
-              </div>
-            </div>
+            <h3 className="mt-4 font-display text-lg font-bold">{p.title}</h3>
+            <p className="mt-2 text-sm text-muted-foreground">{p.desc}</p>
           </motion.div>
         ))}
       </div>
@@ -815,7 +825,7 @@ function DownloadCTA() {
         <div className="relative">
           <div className="mx-auto inline-flex items-center gap-2 rounded-full neu-sm px-4 py-1.5 text-xs font-semibold text-muted-foreground">
             <Award className="h-3.5 w-3.5 text-warning" />
-            Join 100,000+ players
+            Free to download, no deposits
           </div>
           <h2 className="mt-4 font-display text-3xl font-extrabold sm:text-5xl">
             Start earning <span className="text-gradient">today</span>
