@@ -236,6 +236,18 @@ function PrivacyPage() {
               delete your account, personal data is removed within 30 days except where
               retention is required by law or for fraud prevention.
             </p>
+            <p>
+              Specifically, deleting your account removes your sign-in account, profile,
+              coin balance, device and login records. We retain reward and withdrawal
+              transaction records and fraud-prevention/security audit logs, which no
+              longer link to a live account, for accounting, legal compliance and fraud
+              prevention. You can delete your account in the app (Profile, then Delete
+              Account) or request deletion at{" "}
+              <a className="font-semibold text-primary underline" href="/delete-account">
+                coinshub.live/delete-account
+              </a>
+              .
+            </p>
           </Card>
 
           <Card id="children" icon={Baby} title="Children's Privacy (18+)">

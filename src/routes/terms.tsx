@@ -52,7 +52,7 @@ function TermsPage() {
         <h1 className="mt-4 font-display text-4xl font-extrabold sm:text-5xl">
           Terms & <span className="text-gradient">Conditions</span>
         </h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last Updated: January 15, 2026</p>
+        <p className="mt-3 text-sm text-muted-foreground">Last Updated: December 10, 2026</p>
       </motion.div>
 
       <div className="mt-14 grid gap-10 lg:grid-cols-[260px_1fr]">
@@ -125,6 +125,11 @@ function TermsPage() {
             <p>
               Requests are accepted between the 1st and 7th of each month, reviewed
               between the 8th and 14th, and processed on the 15th.
+            </p>
+            <p>
+              In practice, payouts usually arrive about{" "}
+              <strong className="text-foreground">45–60 days</strong> after the coins are
+              earned, because we pay out after our advertising partners pay us.
             </p>
           </Card>
 
