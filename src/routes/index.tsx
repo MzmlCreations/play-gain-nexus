@@ -729,7 +729,7 @@ function Testimonials() {
     {
       icon: Clock,
       title: "Clear payout timeline",
-      desc: "The first withdrawal is processed in about two months, then payouts follow the monthly schedule on the 15th.",
+      desc: "The first withdrawal usually arrives in about 45–60 days, then payouts follow the monthly schedule on the 15th.",
     },
     {
       icon: Globe,
@@ -777,7 +777,7 @@ export const FAQS = [
   { q: "How do I earn?", a: "Play any of the three games, watch rewarded videos, complete surveys, and finish simple offers. Every completed activity credits coins to your wallet." },
   { q: "Do I need investment?", a: "No. Coins Hub is not an investment, gambling, or trading platform. All earning methods are 100% free." },
   { q: "How are rewards calculated?", a: "Coins earned depend on your country tier and the ad or offer. Coins convert to real rewards at a rate of 1,000 coins = $1." },
-  { q: "How long do withdrawals take?", a: "Your first withdrawal takes about two months as described in the app policy. After that, all withdrawals follow the regular monthly schedule (payouts on the 15th)." },
+  { q: "How long do withdrawals take?", a: "Your first withdrawal usually arrives in about 45–60 days, as described in the app policy. After that, all withdrawals follow the regular monthly schedule (payouts on the 15th)." },
   { q: "Can I play multiple games?", a: "Yes, all three games (Coin Runner, Coin Stack, Coin Match) share the same wallet." },
   { q: "How do surveys work?", a: "Our survey partners match you with short questionnaires. Complete them honestly and you'll be credited coins once the partner verifies your response." },
   { q: "Why are ads required?", a: "Rewarded video ads are how we generate the revenue that funds your payouts, that's what keeps Coins Hub free." },

@@ -140,7 +140,7 @@ function RewardsPage() {
 
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           <InfoBlock icon={Calendar} title="First withdrawal">
-            Your first withdrawal takes about two months as described in the app policy. Coins
+            Your first withdrawal usually arrives in about 45–60 days, as described in the app policy. Coins
             earned in a month become available for withdrawal two months later.
           </InfoBlock>
           <InfoBlock icon={UserCheck} title="Recurring withdrawals">

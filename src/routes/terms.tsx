@@ -147,8 +147,8 @@ function TermsPage() {
             <p>
               We may suspend or terminate accounts at our discretion for violations of
               these Terms. Users may appeal a suspension by contacting{" "}
-              <a href="mailto:privacy@coinhub.com" className="text-primary underline">
-                privacy@coinhub.com
+              <a href="mailto:support@coinshub.live" className="text-primary underline">
+                support@coinshub.live
               </a>{" "}
               within 30 days.
             </p>
@@ -179,8 +179,8 @@ function TermsPage() {
             </div>
             <p className="mt-2">
               Email us at{" "}
-              <a href="mailto:privacy@coinhub.com" className="text-primary underline">
-                privacy@coinhub.com
+              <a href="mailto:support@coinshub.live" className="text-primary underline">
+                support@coinshub.live
               </a>{" "}
              , Coins Hub LLC, 1021 E Lincolnway, Unit #1813, Cheyenne, WY 82001.
             </p>

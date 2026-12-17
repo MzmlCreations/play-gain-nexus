@@ -205,8 +205,8 @@ function PrivacyPage() {
               have the right to access, correct, delete, restrict, port and object to
               the processing of your personal data. To exercise these rights contact us
               at{" "}
-              <a href="mailto:privacy@coinhub.com" className="text-primary underline">
-                privacy@coinhub.com
+              <a href="mailto:support@coinshub.live" className="text-primary underline">
+                support@coinshub.live
               </a>
               .
             </p>
@@ -293,8 +293,8 @@ function PrivacyPage() {
           <Card id="contact" icon={Mail} title="Contact Information">
             <p>
               Questions about this policy or your data? Reach us at{" "}
-              <a href="mailto:privacy@coinhub.com" className="text-primary underline">
-                privacy@coinhub.com
+              <a href="mailto:support@coinshub.live" className="text-primary underline">
+                support@coinshub.live
               </a>
               .
             </p>

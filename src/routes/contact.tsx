@@ -50,8 +50,8 @@ function ContactPage() {
         {/* Left column */}
         <div className="space-y-4">
           <InfoCard icon={Mail} title="Support Email">
-            <a href="mailto:privacy@coinhub.com" className="text-primary underline">
-              privacy@coinhub.com
+            <a href="mailto:support@coinshub.live" className="text-primary underline">
+              support@coinshub.live
             </a>
           </InfoCard>
           <InfoCard icon={Building2} title="Company">
@@ -128,7 +128,7 @@ function ContactPage() {
             },
             {
               q: "How do I delete my account?",
-              a: "Email privacy@coinhub.com from your registered address and we'll process it within 30 days.",
+              a: "Email support@coinshub.live from your registered address and we'll process it within 30 days.",
             },
             {
               q: "Do you offer partnerships?",
